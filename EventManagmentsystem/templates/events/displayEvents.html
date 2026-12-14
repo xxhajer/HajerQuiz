@@ -1,0 +1,19 @@
+{% extends "events/layout.html" %}
+
+
+{% block body %}
+    <h1>All Events</h1>
+    {% for event in events %}
+        <ul>
+            <li>{{ event.name }}</li>
+            <li>{{ event.date }}</li>
+            <li>{{ event.location }}</li>
+        </ul>
+    {% empty %}
+        <p>No events available.</p>
+    {% endfor %}
+   
+        <a href="{% url 'events:home' %}">Welcome Page</a>
+        <a href="{% url 'events:add' %}">Add Event</a>
+    
+{% endblock %}

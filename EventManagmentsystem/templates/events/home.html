@@ -1,0 +1,11 @@
+{% extends "events/layout.html" %}
+
+
+{% block body %}
+    <h1>Event Management System</h1>
+    <p>Welcome! This website helps you organize your events. You can add a new event and view the list of all your events.</p>
+    
+        <a href="{% url 'events:add' %}">Add Event</a>
+        <a href="{% url 'events:display' %}">Display All Events</a>
+    
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "events/layout.html" %}
+
+{% block body %}
+    <h1>Add New Event</h1>
+    <form action="{% url 'events:add' %}" method="post">
+        {% csrf_token %}
+        Event Name:
+        <input type="text" name="name">
+
+        Event Date:
+        <input type="date" name="date">
+
+        Event Location:
+        <input type="text" name="location">
+
+        <input type="submit" value="Submit Event">
+    </form>
+   
+        <a href="{% url 'events:home' %}">Welcome Page</a>
+        <a href="{% url 'events:display' %}">All Events</a>
+    
+{% endblock %}
